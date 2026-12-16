@@ -1,0 +1,88 @@
+{
+  "clauses": [
+    {
+      "excerpt": "simple arrangement",
+      "id": "simple",
+      "lean_fragment": "simple605 a b",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "number of bounded cells",
+      "id": "cells",
+      "lean_fragment": "(cells605 a b).card",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "I={n-1\\choose d}",
+      "id": "choose",
+      "lean_fragment": "Nat.choose (n-1) d",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-58f204f91a0c87a554d0655da5585b0c438ea125",
+  "reading": {
+    "en": {
+      "contribution": "The binomial count fixes the denominator and proves that the averaging set is nonempty.",
+      "credit": "Antoine Deza and Feng Xie recall this classical arrangement count at the start of Section 1. Credit here identifies the written source of the formula.",
+      "motivation": "The denominator in the average appears to depend on the arrangement. How much information about its geometry is needed to find it?",
+      "statement": "For $d\\ge1$ and $n\\ge d+1$, a simple arrangement of $n$ hyperplanes in $\\mathbb R^d$ has exactly $\\binom{n-1}{d}$ bounded cells.",
+      "title": "Counting bounded cells in a simple hyperplane arrangement"
+    },
+    "zh": {
+      "contribution": "该二项式给出固定的分母，同时保证参与平均的胞腔非空。",
+      "credit": "Antoine Deza 和 Feng Xie 在第一节开头列出这一经典计数公式，署名指明所用的文献来源。",
+      "motivation": "平均值的分母看似依赖超平面的具体位置。计算它究竟需要哪些几何信息？",
+      "statement": "设 $d\\ge1$ 且 $n\\ge d+1$。实 $d$ 维空间中由 $n$ 个超平面组成的简单排列恰有 $\\binom{n-1}{d}$ 个有界胞腔。",
+      "title": "简单超平面排列的有界胞腔计数"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-065807-6C3C-BoundedCellCountForSimpleRealArrangements",
+  "review_scope": {
+    "boundary_cases": "In dimension one there are n−1 bounded intervals. At n = d+1 the count is one.",
+    "correspondence": {
+      "conclusion": "For $d\\ge1$ and $n\\ge d+1$, a simple arrangement of $n$ hyperplanes in $\\mathbb R^d$ has exactly $\\binom{n-1}{d}$ bounded cells.",
+      "correspondence": "Each nonempty strict chamber has a unique sign vector. Counting these vectors after imposing boundedness gives the number I in the source.",
+      "definitions": "Linear forms and thresholds specify affine hyperplanes. Sign vectors give intersections of open halfspaces. A nonempty intersection is convex, and different sign vectors cannot belong to one component. Interpolation toward a strict witness approximates every point satisfying the weak inequalities. Thus the weak region is the closure. A common coordinate bound expresses boundedness.",
+      "hypotheses": "In real affine space take nonzero normals. Every choice of $d$ hyperplanes meets at a unique point and no $d+1$ meet. Count closures of bounded components of the complement.",
+      "reviewer": "site-review-uiMVaOsjwWPXGJFkOsfJQGsAjXk7fZsAxDugUTEHc1s",
+      "scope": "In dimension one there are n−1 bounded intervals. At n = d+1 the count is one.",
+      "source_statement": "For $d\\ge1$ and $n\\ge d+1$, a simple arrangement of $n$ hyperplanes in $\\mathbb R^d$ has exactly $\\binom{n-1}{d}$ bounded cells."
+    },
+    "dependencies": "Real linear maps, sign vectors and finite sets.",
+    "domains": "Real arrangements of n hyperplanes in positive dimension d with n at least d+1.",
+    "nonvacuity": "For distinct parameters t, setting the polynomial with coordinate coefficients of degrees zero to d-1 equal to t raised to d gives an arrangement by Vandermonde interpolation and the root bound.",
+    "preparer": "site-publication-58f204f91a0c87a554d0655da5585b0c438ea125",
+    "reviewer": "site-review-uiMVaOsjwWPXGJFkOsfJQGsAjXk7fZsAxDugUTEHc1s",
+    "source_sha256": "64b663abb43e9b85c87b45606723647fc0aee56fd44f2d2234c07a088a91bdc0",
+    "target_digest": "417f89cd19f9cecae7a0121e6062dc9b337db0649117022bbd40c58aa84fb490"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Antoine Deza",
+      "Feng Xie"
+    ],
+    "locator": "Open Problem Garden, node 605, Discussion, number of bounded cells",
+    "path": "README.md",
+    "prior_credit": "Antoine Deza and Feng Xie recall this classical arrangement count at the start of Section 1. Credit here identifies the written source of the formula.",
+    "revision": "58f204f91a0c87a554d0655da5585b0c438ea125",
+    "sha256": "64b663abb43e9b85c87b45606723647fc0aee56fd44f2d2234c07a088a91bdc0"
+  },
+  "source_digest": "64b663abb43e9b85c87b45606723647fc0aee56fd44f2d2234c07a088a91bdc0",
+  "sources": {
+    "README.md": {
+      "sha256": "64b663abb43e9b85c87b45606723647fc0aee56fd44f2d2234c07a088a91bdc0"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Basic.Real.Basic\nimport Mathlib.Data.Nat.Choose.Basic\nimport Mathlib.Algebra.BigOperators.Group.Finset.Basic\nimport Mathlib.Data.Fintype.Pi\nimport Mathlib.Data.Fintype.Powerset\nimport Mathlib.LinearAlgebra.Dimension.Finrank\nimport Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Defs\nimport Mathlib.Order.Lattice.Nat\n\nabbrev E605 (d : ℕ) := Fin d → ℝ\nabbrev Forms605 (d n : ℕ) := Fin n → (E605 d →ₗ[ℝ] ℝ)\n\ndef simple605 {d n : ℕ} (a : Forms605 d n) (b : Fin n → ℝ) : Prop :=\n  (∀ i, a i ≠ 0) ∧\n  (∀ T : Finset (Fin n), T.card = d → ∃! x : E605 d, ∀ i ∈ T, a i x = b i) ∧\n  (∀ T : Finset (Fin n), T.card = d+1 → ¬ ∃ x : E605 d, ∀ i ∈ T, a i x = b i)\n\ndef region605 {d n : ℕ} (a : Forms605 d n) (b : Fin n → ℝ)\n    (s : Fin n → Bool) : Set (E605 d) :=\n  {x | ∀ i, if s i then a i x ≤ b i else b i ≤ a i x}\n\ndef bounded605 {d : ℕ} (P : Set (E605 d)) : Prop :=\n  ∃ r : ℝ, ∀ x ∈ P, ∀ j, |x j| ≤ r\n\nnoncomputable def cells605 {d n : ℕ} (a : Forms605 d n) (b : Fin n → ℝ) :\n    Finset (Fin n → Bool) := by\n  classical\n  exact Finset.univ.filter fun s =>\n    (∃ x : E605 d, ∀ i, if s i then a i x < b i else b i < a i x) ∧\n    bounded605 (region605 a b s)\n\ndef wishpool_target_prop : Prop :=\n  ∀ d n : ℕ, 1 ≤ d → d+1 ≤ n →\n    ∀ (a : Forms605 d n) (b : Fin n → ℝ), simple605 a b →\n      (cells605 a b).card = Nat.choose (n-1) d",
+    "state": "preparing",
+    "target_digest": "417f89cd19f9cecae7a0121e6062dc9b337db0649117022bbd40c58aa84fb490"
+  },
+  "target_id": "proposition"
+}
