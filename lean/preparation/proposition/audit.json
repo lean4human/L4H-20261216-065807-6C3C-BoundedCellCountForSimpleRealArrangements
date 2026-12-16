@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "A simplex arrangement with one extra plane has exactly one bounded cell.",
+      "clause": "simple",
+      "conclusion": "Boundedness of its closure is equivalent to coordinate boundedness in finite dimension. Stanley Proposition 2.4 and the bounded region count give the binomial coefficient in general position.",
+      "definitions": "The two intersection tests encode general position in the full ambient dimension.",
+      "dependencies": "The general position count uses bounded regions in full rank.",
+      "hypotheses": "Unique intersections of dimension many planes and exclusion of larger concurrence express simplicity.",
+      "nonvacuity": "Distinct real parameters give Vandermonde normals and offsets of degree equal to the dimension, ensuring simple arrangements.",
+      "quantifiers": "All real simple arrangements with more hyperplanes than dimensions are counted.",
+      "scope_and_credit": "Antoine Deza and Feng Xie recall this classical arrangement count at the start of Section 1. Credit here identifies the written source of the formula.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A simplex arrangement with one extra plane has exactly one bounded cell.",
+      "clause": "cells",
+      "conclusion": "Boundedness of its closure is equivalent to coordinate boundedness in finite dimension. Stanley Proposition 2.4 and the bounded region count give the binomial coefficient in general position.",
+      "definitions": "The filtered signs require strict feasibility and bounded closure.",
+      "dependencies": "The general position count uses bounded regions in full rank.",
+      "hypotheses": "Unique intersections of dimension many planes and exclusion of larger concurrence express simplicity.",
+      "nonvacuity": "Distinct real parameters give Vandermonde normals and offsets of degree equal to the dimension, ensuring simple arrangements.",
+      "quantifiers": "All real simple arrangements with more hyperplanes than dimensions are counted.",
+      "scope_and_credit": "Antoine Deza and Feng Xie recall this classical arrangement count at the start of Section 1. Credit here identifies the written source of the formula.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A simplex arrangement with one extra plane has exactly one bounded cell.",
+      "clause": "choose",
+      "conclusion": "Boundedness of its closure is equivalent to coordinate boundedness in finite dimension. Stanley Proposition 2.4 and the bounded region count give the binomial coefficient in general position.",
+      "definitions": "Natural choose uses the number of planes decreased by one as its upper index.",
+      "dependencies": "The general position count uses bounded regions in full rank.",
+      "hypotheses": "Unique intersections of dimension many planes and exclusion of larger concurrence express simplicity.",
+      "nonvacuity": "Distinct real parameters give Vandermonde normals and offsets of degree equal to the dimension, ensuring simple arrangements.",
+      "quantifiers": "All real simple arrangements with more hyperplanes than dimensions are counted.",
+      "scope_and_credit": "Antoine Deza and Feng Xie recall this classical arrangement count at the start of Section 1. Credit here identifies the written source of the formula.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "7e6c5b9bf6207d77276bbccb2447b58222f99a4b1e5d27252dcb442baccd6281",
+  "repository": "lean4human/L4H-20261216-065807-6C3C-BoundedCellCountForSimpleRealArrangements",
+  "reviewer_operation": "site-review-uiMVaOsjwWPXGJFkOsfJQGsAjXk7fZsAxDugUTEHc1s",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Each strict sign pattern gives one convex connected component. Boundedness of its closure is equivalent to coordinate boundedness in finite dimension. Stanley Proposition 2.4 and the bounded region count give the binomial coefficient in general position.",
+  "source_digest": "64b663abb43e9b85c87b45606723647fc0aee56fd44f2d2234c07a088a91bdc0",
+  "target_id": "proposition"
+}
