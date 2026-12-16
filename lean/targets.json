@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "417f89cd19f9cecae7a0121e6062dc9b337db0649117022bbd40c58aa84fb490",
-      "source": {
-        "revision": "58f204f91a0c87a554d0655da5585b0c438ea125",
-        "path": "README.md",
-        "sha256": "64b663abb43e9b85c87b45606723647fc0aee56fd44f2d2234c07a088a91bdc0",
-        "authors": [
-          "Antoine Deza",
-          "Feng Xie"
-        ],
-        "locator": "Open Problem Garden, node 605, Discussion, number of bounded cells",
-        "prior_credit": "Antoine Deza and Feng Xie recall this classical arrangement count at the start of Section 1. Credit here identifies the written source of the formula."
-      },
       "reading": {
         "en": {
           "statement": "For $d\\ge1$ and $n\\ge d+1$, a simple arrangement of $n$ hyperplanes in $\\mathbb R^d$ has exactly $\\binom{n-1}{d}$ bounded cells.",
@@ -36,7 +23,44 @@
           "title": "简单超平面排列的有界胞腔计数",
           "value": "该二项式给出固定的分母，同时保证参与平均的胞腔非空。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "In dimension one there are n−1 bounded intervals. At n = d+1 the count is one.",
+        "correspondence": {
+          "conclusion": "For $d\\ge1$ and $n\\ge d+1$, a simple arrangement of $n$ hyperplanes in $\\mathbb R^d$ has exactly $\\binom{n-1}{d}$ bounded cells.",
+          "correspondence": "Each nonempty strict chamber has a unique sign vector. Counting these vectors after imposing boundedness gives the number I in the source.",
+          "definitions": "Linear forms and thresholds specify affine hyperplanes. Sign vectors give intersections of open halfspaces. A nonempty intersection is convex, and different sign vectors cannot belong to one component. Interpolation toward a strict witness approximates every point satisfying the weak inequalities. Thus the weak region is the closure. A common coordinate bound expresses boundedness.",
+          "hypotheses": "In real affine space take nonzero normals. Every choice of $d$ hyperplanes meets at a unique point and no $d+1$ meet. Count closures of bounded components of the complement.",
+          "reviewer": "site-review-uiMVaOsjwWPXGJFkOsfJQGsAjXk7fZsAxDugUTEHc1s",
+          "scope": "In dimension one there are n−1 bounded intervals. At n = d+1 the count is one.",
+          "source_statement": "For $d\\ge1$ and $n\\ge d+1$, a simple arrangement of $n$ hyperplanes in $\\mathbb R^d$ has exactly $\\binom{n-1}{d}$ bounded cells."
+        },
+        "dependencies": "Real linear maps, sign vectors and finite sets.",
+        "domains": "Real arrangements of n hyperplanes in positive dimension d with n at least d+1.",
+        "evidence": {
+          "audit_sha256": "171a969af19b9425f0f5400bb390e5fc8d09aa31aa51f58cb53806b2fe490da8",
+          "owner_pull_request": 1,
+          "proposal_sha256": "7e6c5b9bf6207d77276bbccb2447b58222f99a4b1e5d27252dcb442baccd6281"
+        },
+        "nonvacuity": "For distinct parameters t, setting the polynomial with coordinate coefficients of degrees zero to d-1 equal to t raised to d gives an arrangement by Vandermonde interpolation and the root bound.",
+        "preparer": "site-publication-58f204f91a0c87a554d0655da5585b0c438ea125",
+        "reviewer": "site-review-uiMVaOsjwWPXGJFkOsfJQGsAjXk7fZsAxDugUTEHc1s",
+        "source_sha256": "64b663abb43e9b85c87b45606723647fc0aee56fd44f2d2234c07a088a91bdc0",
+        "target_digest": "417f89cd19f9cecae7a0121e6062dc9b337db0649117022bbd40c58aa84fb490"
+      },
+      "source": {
+        "authors": [
+          "Antoine Deza",
+          "Feng Xie"
+        ],
+        "locator": "Open Problem Garden, node 605, Discussion, number of bounded cells",
+        "path": "README.md",
+        "prior_credit": "Antoine Deza and Feng Xie recall this classical arrangement count at the start of Section 1. Credit here identifies the written source of the formula.",
+        "revision": "58f204f91a0c87a554d0655da5585b0c438ea125",
+        "sha256": "64b663abb43e9b85c87b45606723647fc0aee56fd44f2d2234c07a088a91bdc0"
+      },
+      "state": "ready",
+      "target_digest": "417f89cd19f9cecae7a0121e6062dc9b337db0649117022bbd40c58aa84fb490"
     }
   }
 }
