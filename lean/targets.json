@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-065807-6C3C-BoundedCellCountForSimpleRealArrangements",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "417f89cd19f9cecae7a0121e6062dc9b337db0649117022bbd40c58aa84fb490",
+      "source": {
+        "revision": "58f204f91a0c87a554d0655da5585b0c438ea125",
+        "path": "README.md",
+        "sha256": "64b663abb43e9b85c87b45606723647fc0aee56fd44f2d2234c07a088a91bdc0",
+        "authors": [
+          "Antoine Deza",
+          "Feng Xie"
+        ],
+        "locator": "Open Problem Garden, node 605, Discussion, number of bounded cells",
+        "prior_credit": "Antoine Deza and Feng Xie recall this classical arrangement count at the start of Section 1. Credit here identifies the written source of the formula."
+      },
+      "reading": {
+        "en": {
+          "statement": "For $d\\ge1$ and $n\\ge d+1$, a simple arrangement of $n$ hyperplanes in $\\mathbb R^d$ has exactly $\\binom{n-1}{d}$ bounded cells.",
+          "title": "Counting bounded cells in a simple hyperplane arrangement",
+          "value": "The binomial count fixes the denominator and proves that the averaging set is nonempty."
+        },
+        "zh": {
+          "statement": "设 $d\\ge1$ 且 $n\\ge d+1$。实 $d$ 维空间中由 $n$ 个超平面组成的简单排列恰有 $\\binom{n-1}{d}$ 个有界胞腔。",
+          "title": "简单超平面排列的有界胞腔计数",
+          "value": "该二项式给出固定的分母，同时保证参与平均的胞腔非空。"
+        }
+      }
+    }
+  }
 }
